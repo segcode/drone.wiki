@@ -6,11 +6,13 @@ The drone build can be broken down into 5 stages
 - [Compiling a components list](#compiling-a-components-list)
 - [Assembly of components](#assembly-of-components)
 - [Configuration of flight controller](#configuration-of-flight-controller)
-- [Flight Tests](#flight-tests)
+- [Flight tests](#flight-tests)
 
 ## Identifying the correct drone type
 
-TODO
+There are a few different factors to consider when building a drone, and it's important to identify which kind of drone you are wanting to build and fly. For example, while most commercial drones are quadcopters (have 4 rotors), you may wish to have a drone with 5 or more rotors. Furthermore, most common drones will have their rotors positioned on the same horizontal plane and fixed in those positions, but you can also have drones that can angle their rotors for increased movement.
+
+For our drone, we have chosen a quadcopter style drone with non-angled rotors, as this will be the first time the society has built and flown a drone, and these types of drones are significantly easier to build and fly for first timers.
 
 ## Compiling a components list
 
@@ -33,3 +35,31 @@ Primary components are those which are essential in order to build the functioni
 | Bullet Connector Adapters | [C0002B RC Connector 3.5mm Male](https://www.ebay.co.uk/itm/C0002B-RC-Connector-3-5mm-Gold-Male-Bullet-to-2mm-2-0mm-Female-Bullet-Adapter-x3/401064997190) | Yes | Secondary |
 | FPV |  | No | Secondary |
 | VR Goggles |  | No | Secondary |
+
+A full breakdown of why each component is necessary can be found on the [Component List](https://github.com/segcode/drone/wiki/Component-List) page
+
+## Assembly of components
+
+This will be the bulk of the project, and involves great attention to detail as if any small part of the drone doesn't work then it will not fly, or not fly properly. For example, when wiring up ESC's to motors, there is a difference in how you wire up CW and CCW motors, and getting these wrong will result in the drone not taking off.
+
+A comprehensive set of tutorials will be written in the [Tutorials](https://github.com/segcode/drone/wiki/Tutorials) section of the wiki, covering the main sequence of assembly:
+
+1. Motor and ESC connection
+2. Motor installation
+3. Frame build
+4. Battery and PDB connection
+5. ESC and PDB connection
+6. ESC and flight controller installation
+7. ESC and flight controller connection
+8. Tidying up
+9. RX installation
+10. Battery installation
+11. Propeller installation
+
+## Configuration of flight controller
+
+TODO
+
+## Flight tests
+
+TODO
