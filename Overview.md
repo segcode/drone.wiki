@@ -58,7 +58,9 @@ A comprehensive set of tutorials will be written in the [Tutorials](https://gith
 
 ## Configuration of flight controller
 
-TODO
+Once the drone has been assembled, the flight controller needs to be configured with controller software so that it's able to use the radio system, and control the ESC's as intended. As we are using an OpenPilot board, we will be using the [LibrePilot](https://www.librepilot.org/site/index.html) software to configure our drone.
+
+Luckily, there is a [video tutorial](https://www.youtube.com/watch?v=W4_PzV1Lsaw) explaining how to configure a drone very similar to ours using the LibrePilot software, however there are a few notable exceptions to our build. These will be outlined in the [Configuration](https://github.com/segcode/drone/wiki/Configuration) section of the wiki.
 
 ## Flight tests
 
